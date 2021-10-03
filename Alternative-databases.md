@@ -2,5 +2,12 @@ I am investigating whether we could achieve better performance with an alternati
 
 # ClickHouse
 # Timescaledb
+
+* Time-series aggregates can't contain joins.
+
 # Citus
 # Materialize
+# Pinot
+# PipelineDB
+
+* Defunct
